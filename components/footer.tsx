@@ -1,6 +1,6 @@
 'use client';
 
-import { Github, Linkedin, Mail, Heart } from 'lucide-react';
+import { Github, Mail, Heart } from 'lucide-react';
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -8,17 +8,12 @@ export function Footer() {
   const socialLinks = [
     {
       icon: Github,
-      href: 'https://github.com',
+      href: 'https://github.com/VinceAvena',
       label: 'GitHub',
     },
     {
-      icon: Linkedin,
-      href: 'https://linkedin.com',
-      label: 'LinkedIn',
-    },
-    {
       icon: Mail,
-      href: 'mailto:your.email@example.com',
+      href: 'mailto:vinceavena2@gmail.com',
       label: 'Email',
     },
   ];
@@ -47,7 +42,7 @@ export function Footer() {
 
           <div className="flex items-center space-x-2 text-sm text-muted-foreground">
             <p>
-              © {currentYear} Your Name. All rights reserved.
+              © {currentYear} Vince Avena. All rights reserved.
             </p>
           </div>
 

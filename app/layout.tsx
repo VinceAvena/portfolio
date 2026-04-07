@@ -6,8 +6,8 @@ import { Providers } from './providers';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'Your Name - Portfolio',
-  description: 'BSIT Student & Aspiring Web Developer - Portfolio showcasing projects, skills, and experience',
+  title: 'Vince Avena - Portfolio',
+  description: 'Explorer & Web Developer - Portfolio showcasing projects, skills, and learning journey',
   openGraph: {
     images: [
       {

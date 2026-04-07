@@ -12,8 +12,8 @@ const projects = [
       'A modern task management application with drag-and-drop functionality, real-time updates, and team collaboration features. Includes priority levels, due dates, and progress tracking.',
     techStack: ['React', 'Node.js', 'MongoDB', 'Socket.io'],
     image: '/placeholder-project.jpg',
-    github: 'https://github.com',
-    demo: 'https://demo.com',
+    github: 'https://github.com/VinceAvena/task-management',
+    demo: '',
   },
   {
     title: 'Weather Forecast App',
@@ -21,8 +21,8 @@ const projects = [
       'Interactive weather application providing real-time weather data, 7-day forecasts, and location-based weather alerts. Features beautiful UI with animated weather icons and responsive design.',
     techStack: ['JavaScript', 'API Integration', 'CSS3', 'HTML5'],
     image: '/placeholder-project.jpg',
-    github: 'https://github.com',
-    demo: 'https://demo.com',
+    github: 'https://github.com/VinceAvena/weather-app',
+    demo: '',
   },
   {
     title: 'Recipe Sharing Platform',
@@ -30,8 +30,8 @@ const projects = [
       'Community-driven recipe sharing platform where users can post, browse, and save recipes. Includes user authentication, rating system, and advanced search with filters.',
     techStack: ['PHP', 'MySQL', 'Bootstrap', 'jQuery'],
     image: '/placeholder-project.jpg',
-    github: 'https://github.com',
-    demo: 'https://demo.com',
+    github: 'https://github.com/VinceAvena/recipe-platform',
+    demo: '',
   },
   {
     title: 'Expense Tracker',
@@ -39,8 +39,8 @@ const projects = [
       'Personal finance management tool for tracking income and expenses with visual analytics. Features budget planning, category management, and monthly financial reports with charts.',
     techStack: ['Python', 'Flask', 'SQLite', 'Chart.js'],
     image: '/placeholder-project.jpg',
-    github: 'https://github.com',
-    demo: 'https://demo.com',
+    github: 'https://github.com/VinceAvena/expense-tracker',
+    demo: '',
   },
   {
     title: 'Blog Content Management System',
@@ -48,8 +48,8 @@ const projects = [
       'Full-featured CMS for creating and managing blog content with rich text editor, media uploads, and SEO optimization. Includes user roles, comments system, and analytics dashboard.',
     techStack: ['Next.js', 'Tailwind CSS', 'MySQL', 'REST API'],
     image: '/placeholder-project.jpg',
-    github: 'https://github.com',
-    demo: 'https://demo.com',
+    github: 'https://github.com/VinceAvena/blog-cms',
+    demo: '',
   },
   {
     title: 'Online Quiz Application',
@@ -57,8 +57,8 @@ const projects = [
       'Interactive quiz platform with timed questions, instant feedback, and score tracking. Features multiple question types, difficulty levels, and performance analytics for students.',
     techStack: ['JavaScript', 'PHP', 'MySQL', 'Bootstrap'],
     image: '/placeholder-project.jpg',
-    github: 'https://github.com',
-    demo: 'https://demo.com',
+    github: 'https://github.com/VinceAvena/quiz-app',
+    demo: '',
   },
 ];
 
@@ -77,16 +77,15 @@ export function ProjectsSection() {
           {projects.map((project, index) => (
             <Card
               key={index}
-              className="group hover:shadow-xl transition-all duration-300 hover:-translate-y-2 flex flex-col"
+              className="flex flex-col border shadow-none hover:border-gray-400 dark:hover:border-gray-600 transition-colors"
             >
               <CardHeader className="p-0">
-                <div className="relative h-48 bg-gradient-to-br from-blue-500/10 via-cyan-500/10 to-teal-500/10 rounded-t-lg flex items-center justify-center overflow-hidden">
-                  <Image className="h-16 w-16 text-muted-foreground/20" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                <div className="relative h-48 bg-gray-200 dark:bg-gray-700 rounded-t-lg flex items-center justify-center overflow-hidden">
+                  <Image className="h-16 w-16 text-gray-400 dark:text-gray-500" />
                 </div>
               </CardHeader>
               <CardContent className="p-6 flex-grow">
-                <h3 className="text-xl font-semibold mb-2 group-hover:text-primary transition-colors">
+                <h3 className="text-xl font-semibold mb-2">
                   {project.title}
                 </h3>
                 <p className="text-sm text-muted-foreground mb-4 line-clamp-3">
@@ -101,25 +100,27 @@ export function ProjectsSection() {
                 </div>
               </CardContent>
               <CardFooter className="p-6 pt-0 flex gap-2">
-                <Button
-                  variant="default"
-                  size="sm"
-                  className="flex-1 group/btn"
-                  asChild
-                >
-                  <a
-                    href={project.demo}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                {project.demo && (
+                  <Button
+                    variant="default"
+                    size="sm"
+                    className="flex-1"
+                    asChild
                   >
-                    <ExternalLink className="mr-2 h-4 w-4 group-hover/btn:scale-110 transition-transform" />
-                    View Project
-                  </a>
-                </Button>
+                    <a
+                      href={project.demo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <ExternalLink className="mr-2 h-4 w-4" />
+                      View Project
+                    </a>
+                  </Button>
+                )}
                 <Button
-                  variant="outline"
+                  variant={project.demo ? 'outline' : 'default'}
                   size="sm"
-                  className="flex-1 group/btn"
+                  className="flex-1"
                   asChild
                 >
                   <a
@@ -127,7 +128,7 @@ export function ProjectsSection() {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <Github className="mr-2 h-4 w-4 group-hover/btn:rotate-12 transition-transform" />
+                    <Github className="mr-2 h-4 w-4" />
                     GitHub
                   </a>
                 </Button>

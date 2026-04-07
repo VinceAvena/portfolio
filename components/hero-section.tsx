@@ -19,25 +19,24 @@ export function HeroSection() {
     >
       <div className="max-w-4xl mx-auto text-center">
         <div className="mb-8 inline-block animate-fade-in">
-          <Avatar className="w-32 h-32 mx-auto border-4 border-primary/20 shadow-lg">
+          <Avatar className="w-32 h-32 mx-auto border-4 border-gray-400 shadow-md">
             <AvatarImage src="/profile.jpg" />
-            <AvatarFallback className="text-3xl font-bold bg-gradient-to-br from-blue-500 to-cyan-500 text-white">
-              RL
+            <AvatarFallback className="text-3xl font-bold bg-gradient-to-br from-gray-300 to-gray-400 text-gray-700">
+              VA
             </AvatarFallback>
           </Avatar>
         </div>
 
-        <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 bg-gradient-to-r from-blue-600 via-cyan-600 to-teal-600 bg-clip-text text-transparent animate-fade-in-up">
-          Reggie Lovett
+        <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 text-foreground animate-fade-in-up">
+          Vince Avena
         </h1>
 
         <p className="text-xl sm:text-2xl text-muted-foreground mb-4 animate-fade-in-up animation-delay-100">
-          BSIT Student at St. Paul University Philippines | Aspiring Developer
+          Explorer & Knowledge Seeker | Web Developer
         </p>
 
         <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed animate-fade-in-up animation-delay-200">
-          A second-year Bachelor of Science in Information Technology student passionate about technology and software development.
-          Committed to building strong technical foundations while developing practical problem-solving skills through academic projects and extracurricular activities.
+          An aspiring developer passionate about learning and taking on challenges. I actively participate in seminars and workshops to broaden my knowledge, tackle complex problems, and grow as a developer. Committed to continuous learning and practical skill development.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-4 mb-12 animate-fade-in-up animation-delay-300">

@@ -1,4 +1,4 @@
-# CV Website - Reggie Lovett
+# CV Website - Vince Avena
 
 A modern, responsive CV website built with Next.js, React, and Tailwind CSS. Features a clean design with dark/light mode support, smooth animations, and professional sections showcasing skills, experience, and education.
 
@@ -87,15 +87,15 @@ npm run start
 ## 📄 About
 
 This CV website showcases:
-- **Name:** Reggie Lovett
-- **Education:** BSIT 2nd Year Student
-- **Skills:** C++, Python, Java, PHP, HTML, CSS
-- **Contact:** reggielovett143@gmail.com
+- **Name:** Vince Avena
+- **Role:** Explorer & Web Developer
+- **Status:** Continuously learning and taking on challenges
+- **Contact:** vinceavena2@gmail.com
 
 ## 🔗 Links
 
 - **GitHub:** https://github.com/ReggieLovett
-- **Email:** reggielovett143@gmail.com
+- **Email:** vinceavena2@gmail.com
 
 ## 📝 License
 

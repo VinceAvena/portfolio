@@ -16,11 +16,11 @@ export function EducationSection() {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          <Card className="hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+          <Card className="border shadow-none hover:border-gray-400 dark:hover:border-gray-600 transition-colors">
             <CardHeader>
               <div className="flex items-start justify-between mb-4">
-                <div className="p-3 rounded-lg bg-gradient-to-br from-blue-500 to-cyan-500">
-                  <GraduationCap className="h-8 w-8 text-white" />
+                <div className="p-3 rounded-lg bg-gray-300 dark:bg-gray-600">
+                  <GraduationCap className="h-8 w-8 text-gray-700 dark:text-gray-200" />
                 </div>
                 <Badge variant="secondary" className="text-xs">
                   <Calendar className="mr-1 h-3 w-3" />
@@ -65,11 +65,11 @@ export function EducationSection() {
           </Card>
 
           <div className="space-y-6">
-            <Card className="hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+            <Card className="border shadow-none hover:border-gray-400 dark:hover:border-gray-600 transition-colors">
               <CardHeader>
                 <div className="flex items-start space-x-4">
-                  <div className="p-3 rounded-lg bg-gradient-to-br from-green-500 to-emerald-500">
-                    <BookOpen className="h-6 w-6 text-white" />
+                  <div className="p-3 rounded-lg bg-gray-300 dark:bg-gray-600">
+                    <BookOpen className="h-6 w-6 text-gray-700 dark:text-gray-200" />
                   </div>
                   <div className="flex-grow">
                     <h3 className="text-xl font-bold mb-1">Program Focus</h3>

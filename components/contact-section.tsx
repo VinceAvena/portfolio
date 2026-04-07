@@ -33,7 +33,7 @@ export function ContactSection() {
     setIsLoading(true);
 
     try {
-      const response = await fetch('https://formspree.io/f/xvzvvjvo', {
+      const response = await fetch('https://formspree.io/f/xreojybw', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -48,7 +48,7 @@ export function ContactSection() {
       if (response.ok) {
         toast({
           title: 'Success!',
-          description: 'Your message has been sent to reggielovett143@gmail.com',
+          description: 'Your message has been sent to vinceavena2@gmail.com',
         });
         setFormData({ name: '', email: '', message: '' });
       } else {
@@ -73,22 +73,22 @@ export function ContactSection() {
     {
       icon: Mail,
       label: 'Email',
-      value: 'reggielovett143@gmail.com',
-      href: 'mailto:reggielovett143@gmail.com',
+      value: 'vinceavena2@gmail.com',
+      href: 'mailto:vinceavena2@gmail.com',
       color: 'from-blue-500 to-cyan-500',
     },
     {
       icon: Github,
       label: 'GitHub',
-      value: '@ReggieLovett',
-      href: 'https://github.com/ReggieLovett',
+      value: '@VinceAvena',
+      href: 'https://github.com/VinceAvena',
       color: 'from-gray-700 to-gray-900',
     },
     {
-      image: '/superman.jpg',
-      label: 'Hope Core',
+      image: '/Never Give Up.jpg',
+      label: 'Never Give Up',
       isImage: true,
-      href: 'https://youtu.be/wxX6j3y0vaM?si=Q0siCI3kp430fLqf',
+      href: 'https://youtu.be/iFOtXi4UeU0?si=9i14mQYpQXmwbme2',
       color: 'from-red-500 to-blue-500',
     },
   ];

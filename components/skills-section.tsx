@@ -9,13 +9,13 @@ const skillCategories = [
     category: 'Programming Languages',
     icon: Code2,
     skills: ['C++', 'Python', 'Java', 'PHP'],
-    color: 'from-blue-500 to-cyan-500',
+    color: 'bg-gray-300 dark:bg-gray-600',
   },
   {
     category: 'Web Development',
     icon: Globe,
-    skills: ['HTML', 'CSS'],
-    color: 'from-green-500 to-emerald-500',
+    skills: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'HTML', 'CSS'],
+    color: 'bg-gray-300 dark:bg-gray-600',
   },
 ];
 
@@ -38,14 +38,14 @@ export function SkillsSection() {
             return (
               <Card
                 key={category.category}
-                className="group hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+                className="border shadow-none hover:border-gray-400 dark:hover:border-gray-600 transition-colors"
               >
                 <CardContent className="p-6">
                   <div className="flex items-center mb-4">
                     <div
-                      className={`p-3 rounded-lg bg-gradient-to-br ${category.color} mr-4`}
+                      className={`p-3 rounded-lg ${category.color} mr-4`}
                     >
-                      <Icon className="h-6 w-6 text-white" />
+                      <Icon className="h-6 w-6 text-gray-700 dark:text-gray-200" />
                     </div>
                     <h3 className="text-xl font-semibold">{category.category}</h3>
                   </div>
